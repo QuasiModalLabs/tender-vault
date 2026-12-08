@@ -25,7 +25,7 @@ names:
     sources:
     - oag
     - tender_contracting
-    count: 4
+    count: 2
     first_seen: '2026-08-09'
     last_seen: '2026-12-08'
   Canadian Armed Forces:
@@ -41,7 +41,7 @@ names:
     - oag
     - tender_contracting
     - tender_end_user
-    count: 28
+    count: 26
     first_seen: '2026-08-09'
     last_seen: '2026-12-08'
   Canadian Transportation Accident Investigation and Safety Board:
@@ -87,7 +87,7 @@ names:
     sources:
     - tender_contracting
     - tender_end_user
-    count: 12
+    count: 11
     first_seen: '2026-08-09'
     last_seen: '2026-12-08'
   Department of Public Safety and Emergency Preparedness:
@@ -95,7 +95,7 @@ names:
     sources:
     - tender_contracting
     - tender_end_user
-    count: 2
+    count: 1
     first_seen: '2026-08-09'
     last_seen: '2026-12-08'
   Department of Public Works and Government Services:
@@ -103,7 +103,7 @@ names:
     sources:
     - tender_contracting
     - tender_end_user
-    count: 542
+    count: 541
     first_seen: '2026-08-09'
     last_seen: '2026-12-08'
   Department of the Environment:
@@ -164,7 +164,7 @@ names:
     - oag
     - tender_contracting
     - tender_end_user
-    count: 17
+    count: 3
     first_seen: '2026-08-09'
     last_seen: '2026-12-08'
   Parks Canada Agency:
@@ -172,7 +172,7 @@ names:
     sources:
     - tender_contracting
     - tender_end_user
-    count: 37
+    count: 36
     first_seen: '2026-08-09'
     last_seen: '2026-12-08'
   Polar Knowledge Canada:
@@ -197,7 +197,7 @@ names:
     - oag
     - tender_contracting
     - tender_end_user
-    count: 42
+    count: 33
     first_seen: '2026-08-09'
     last_seen: '2026-12-08'
   Treasury Board:
@@ -206,6 +206,6 @@ names:
     - oag
     - tender_contracting
     - tender_end_user
-    count: 18
+    count: 2
     first_seen: '2026-08-09'
     last_seen: '2026-12-08'
